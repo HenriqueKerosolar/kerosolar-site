@@ -2,12 +2,12 @@
   "schema": 1,
   "pecas": {
     "email-smtp": {
-      "versao": "0.1.0",
-      "caminho": "packages/notificacao/email-smtp/0.1.0",
-      "desde": "2026-11-09",
-      "pacote": "vendor/lib-email-smtp-0.1.0.tgz",
-      "sha256": "7f51c5cf38c3a6764f63130a92447b83e826312b37828a77b53907b7c5174b6e",
-      "manifestoSha256": "bd95787bad600efdd3f7b529e40ef47e9f7f2a8fac67531989816276f7cf2da9"
+      "versao": "0.2.0",
+      "caminho": "packages/notificacao/email-smtp/0.2.0",
+      "desde": "2026-11-30",
+      "pacote": "vendor/lib-email-smtp-0.2.0.tgz",
+      "sha256": "7aaf0f1b5918575cf9e40f9eac89098b9bcc90405f539215d8019dcd773da500",
+      "manifestoSha256": "ea66423dc61a9b43c3ae0b18a56e0509dd051d61ff16f3167a4a18ce8b233a10"
     }
   }
 }

@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@lib/email-smtp": "file:vendor/lib-email-smtp-0.1.0.tgz",
+    "@lib/email-smtp": "file:vendor/lib-email-smtp-0.2.0.tgz",
     "next": "16.2.7",
     "react": "19.2.4",
     "react-dom": "19.2.4",
